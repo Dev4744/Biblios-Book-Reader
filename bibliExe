@@ -1,0 +1,23 @@
+# first to execute the application:
+cd ~/Pucsd/Biblios/biblios/
+make
+
+# Different commands to use the application:
+
+$: ./biblios import [<bookInput>]
+	- to store new books into the database and vocabulary
+
+$: ./biblios list
+	- to list all the stored books names with ids
+
+$: ./biblios read <bookid>
+	- to read the book page by page directly on stdout (terminal) -- each page is of around 4KB
+
+$: ./biblios cat <bookid> | less
+	- to read whole book on less
+
+$: ./biblios info <bookid>
+	- to get info of any perticular book
+
+$: ./biblios verify
+	- to check that application and database is consistant.
